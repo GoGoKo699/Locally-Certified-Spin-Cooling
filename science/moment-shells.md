@@ -2,11 +2,11 @@
 
 ## A dimension threshold
 
-Let σ²=p(1−p), and choose ηₙ=n^(−1/3). Define two weights by rounding n(q−ηₙ) down and n(q+ηₙ) up, denoted k₋ and k₊. Both fractions approach q. The binomial coefficient at an integer k has base-two logarithm n h(k/n)+O(log n) uniformly near q, by Stirling's formula. Since h′(q)>0, the entropy change of order nηₙ dominates both roundoff and logarithmic errors. Therefore
+Let σ²=p(1−p), and choose ηₙ=n^(−1/3). Define two weights by rounding n(q−ηₙ) down and n(q+ηₙ) up, denoted k₋ and k₊. Both fractions approach q. The binomial coefficient at an integer k has base-two logarithm n h(k/n)+O(log n) uniformly near q, by Stirling's formula. Since h′(q)>0, the entropy change of order nηₙ dominates both roundoff and logarithmic errors. Write a = k₋ and b = k₊. Then
 
 ```math
-\sum_{k=0}^{k_-}\binom{n}{k}\le 2^{n-m},\qquad
-\frac{2^{n-m}}{\binom{n}{k_+}}\longrightarrow 0 .
+\sum_{k=0}^{a}\binom{n}{k}\le 2^{n-m},\qquad
+\frac{2^{n-m}}{\binom{n}{b}}\longrightarrow 0 .
 ```
 
 For the first inequality use that the largest summand is the final one and the number of summands is at most n+1. The second ratio decays exponentially in nηₙ. Consequently every string up to k₋ can be cooled by the stated permutation. Conversely the maximally mixed state on the k₊ shell has success at most the displayed ratio under **any** unitary. The overlap of the rotated shell projector with Π is at most the rank of Π.
