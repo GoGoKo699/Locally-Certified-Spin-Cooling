@@ -1,0 +1,16 @@
+# When thermal marginal tests certify only polynomial cooling reliability
+
+> If every 2r-spin marginal is exactly thermal and independent, the worst probability of failing to cool a positive subcapacity fraction jointly is asymptotic to an explicit constant times n⁻ʳ.
+
+The target is simultaneous ground occupation of all m designated spins after an arbitrary closed global unitary. For excitation probability p, rate R=m/n in the limit and binary entropy h, choose p<q<1/2 with h(q)=1−R. The sharp coefficient of n⁻ʳ is r! times [p(1−p)/(q−p)²]ʳ. The result charges the number of supplied spins. It assumes work and global control are available.
+
+## Reading routes
+- [Question and scope](https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling/blob/main/README.md)
+- [Definitions, assumptions and statement](https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling/blob/main/science/README.md)
+- [Matching a Hermite tail bound with an integer shell](https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling/blob/main/science/moment-shells.md)
+- [Worked example](https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling/blob/main/learning/tutorial.md)
+- [Thirty milestones and textbook sections](https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling/blob/main/learning/README.md)
+- [Comparisons and attribution](https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling/blob/main/references/README.md)
+- [Tests, expected output and limitations](https://github.com/GoGoKo699/Locally-Certified-Spin-Cooling/blob/main/verification/README.md)
+
+Use the proof for quantitative claims. Keep the model restrictions with the conclusion.
